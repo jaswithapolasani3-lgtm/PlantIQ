@@ -1,0 +1,200 @@
+{
+  "Corn_(maize)___Cercospora_leaf_spot Gray_leaf_spot": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Corn (maize) - Cercospora leaf spot Gray leaf spot"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Corn_(maize)___Common_rust_": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Corn (maize) - Common rust "
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Corn_(maize)___Northern_Leaf_Blight": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Corn (maize) - Northern Leaf Blight"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Corn_(maize)___healthy": {
+    "steps": [
+      "No treatment needed",
+      "Keep monitoring the plant"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Space plants well"
+    ]
+  },
+  "Potato___Early_blight": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Potato - Early blight"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Potato___Late_blight": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Potato - Late blight"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Potato___healthy": {
+    "steps": [
+      "No treatment needed",
+      "Keep monitoring the plant"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Space plants well"
+    ]
+  },
+  "Tomato___Bacterial_spot": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Tomato - Bacterial spot"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Tomato___Early_blight": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Tomato - Early blight"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Tomato___Late_blight": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Tomato - Late blight"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Tomato___Leaf_Mold": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Tomato - Leaf Mold"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Tomato - Septoria leaf spot"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Tomato - Spider mites Two-spotted spider mite"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Tomato___Target_Spot": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Tomato - Target Spot"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Tomato - Tomato Yellow Leaf Curl Virus"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "steps": [
+      "Remove and destroy badly affected leaves",
+      "Avoid watering the leaves",
+      "Ask a local agriculture officer which treatment suits Tomato - Tomato mosaic virus"
+    ],
+    "prevention": [
+      "Rotate crops each season",
+      "Keep tools clean",
+      "Do not overcrowd plants"
+    ]
+  },
+  "Tomato___healthy": {
+    "steps": [
+      "No treatment needed",
+      "Keep monitoring the plant"
+    ],
+    "prevention": [
+      "Water at the base of the plant",
+      "Space plants well"
+    ]
+  }
+}
